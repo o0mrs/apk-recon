@@ -1,0 +1,16 @@
+# Build outputs
+apk_recon
+*.exe
+*.o
+*.a
+*.so
+
+# Decompiled APK folders
+*_decompiled/
+
+# Tool outputs
+output.txt
+
+# OS specific files
+.DS_Store
+Thumbs.db
